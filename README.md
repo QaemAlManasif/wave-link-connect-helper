@@ -26,4 +26,6 @@ Settings > Apps > Installed apps > **Wave Link Connect Helper** > Uninstall. Its
 
 ## Support
 
+[Setup guide](SETUP.md)
+
 https://qaemdev.com
