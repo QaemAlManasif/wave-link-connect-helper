@@ -1,5 +1,7 @@
 # Set up Wave Link Connect with the Wave Link Connect Helper
 
+> The latest version of this guide is at **[qaemdev.com/guides/wave-link-connect-setup](https://qaemdev.com/guides/wave-link-connect-setup)**.
+
 Wave Link Connect puts Elgato Wave Link's mixer on your XENEON EDGE: a fader, mute and live meter for every channel, both mixes, the output you listen on and your microphone. Wave Link only talks to Elgato's own software, so the widget reaches it through the Wave Link Connect Helper, a free app for your PC. No account, nothing to copy.
 
 Widgets you imported before the helpers came out may still say **Qaem Hub** in their messages; they mean this helper.
